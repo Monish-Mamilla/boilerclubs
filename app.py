@@ -19,7 +19,6 @@ def load_clubs():
 
 
 def search_clubs(clubs, query):
-    # Ignore capitalization and extra spaces for easier searching.
     query = query.strip().lower()
 
     return [
@@ -28,13 +27,36 @@ def search_clubs(clubs, query):
     ]
 
 
+def filter_clubs(clubs, category):
+    if not category:
+        return clubs
+
+    return [
+        club for club in clubs
+        if club["category"] == category
+    ]
+
+
 @app.route("/")
 def home():
     clubs = load_clubs()
     query = request.args.get("search", "")
-    clubs = search_clubs(clubs, query)
+    category = request.args.get("category", "")
 
-    return render_template("index.html", clubs=clubs, query=query)
+    # Generate categories before filtering so every
+    # category remains available in the dropdown.
+    categories = sorted({club["category"] for club in clubs})
+
+    clubs = search_clubs(clubs, query)
+    clubs = filter_clubs(clubs, category)
+
+    return render_template(
+        "index.html",
+        clubs=clubs,
+        query=query,
+        category=category,
+        categories=categories
+    )
 
 
 if __name__ == "__main__":
