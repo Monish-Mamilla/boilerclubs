@@ -1,0 +1,93 @@
+
+[
+    {
+        "id": 1,
+        "name": "Purdue Hackers",
+        "category": "Technology",
+        "description": "A community of students who build creative technology projects together.",
+        "meeting_time": "Weekly hack nights",
+        "events": "Hack nights and workshops",
+        "website": "https://purduehackers.com"
+    },
+    {
+        "id": 2,
+        "name": "Machine Learning at Purdue",
+        "category": "Technology",
+        "description": "Explore artificial intelligence and machine learning through projects and networking.",
+        "meeting_time": "Check club website",
+        "events": "AI and machine learning events",
+        "website": "https://mlpurdue.com"
+    },
+    {
+        "id": 3,
+        "name": "BoilerMake",
+        "category": "Technology",
+        "description": "Organizes a hackathon where students collaborate on software and hardware projects.",
+        "meeting_time": "Check club website",
+        "events": "Annual hackathon",
+        "website": "https://boilermake.org"
+    },
+    {
+        "id": 4,
+        "name": "Purdue Space Program",
+        "category": "Engineering",
+        "description": "Design and build rockets and satellites through hands-on aerospace projects.",
+        "meeting_time": "Check club website",
+        "events": "Rocketry projects and competitions",
+        "website": "https://purdueseds.space"
+    },
+    {
+        "id": 5,
+        "name": "Autonomous Robotics Club",
+        "category": "Engineering",
+        "description": "Develop autonomous robots and explore intelligent systems.",
+        "meeting_time": "Check club website",
+        "events": "Robotics and Intelligent Systems Expo",
+        "website": "https://purduearc.com"
+    },
+    {
+        "id": 6,
+        "name": "Purdue Solar Racing",
+        "category": "Engineering",
+        "description": "Design, build, and race solar-powered vehicles.",
+        "meeting_time": "Check club website",
+        "events": "Solar vehicle competitions",
+        "website": "https://purduesolar.org"
+    },
+    {
+        "id": 7,
+        "name": "b01lers",
+        "category": "Cybersecurity",
+        "description": "Learn cybersecurity through capture-the-flag challenges and competitions.",
+        "meeting_time": "Weekly meetings",
+        "events": "Capture-the-flag competitions",
+        "website": "https://b01lers.com"
+    },
+    {
+        "id": 8,
+        "name": "The Anvil",
+        "category": "Entrepreneurship",
+        "description": "Connect with student entrepreneurs and access startup resources.",
+        "meeting_time": "Check club website",
+        "events": "Entrepreneurship activities",
+        "website": "https://anvilstartups.com"
+    },
+    {
+        "id": 9,
+        "name": "Hack the Future",
+        "category": "Volunteering",
+        "description": "Develop software solutions for nonprofit organizations and local communities.",
+        "meeting_time": "Check club website",
+        "events": "Nonprofit software projects",
+        "website": "https://htfpurdue.org"
+    },
+    {
+        "id": 10,
+        "name": "Launchpad",
+        "category": "Technology",
+        "description": "Connect freshmen with experienced students to develop technical projects.",
+        "meeting_time": "Check club website",
+        "events": "Mentorship and technical projects",
+        "website": "https://launchpadpurdue.com"
+    }
+]
