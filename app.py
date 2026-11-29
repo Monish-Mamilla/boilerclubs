@@ -1,12 +1,12 @@
 
 import json
 from pathlib import Path
-from flask import Flask, render_template
+from flask import Flask, render_template, request
 
 app = Flask(__name__)
 
 # Use an absolute path so the data loads regardless
-# of the directory from which the application is started.
+# of where the application is started.
 DATA_FILE = Path(__file__).resolve().parent / "data" / "clubs.json"
 
 
@@ -18,10 +18,23 @@ def load_clubs():
         return []
 
 
+def search_clubs(clubs, query):
+    # Ignore capitalization and extra spaces for easier searching.
+    query = query.strip().lower()
+
+    return [
+        club for club in clubs
+        if query in club["name"].lower()
+    ]
+
+
 @app.route("/")
 def home():
     clubs = load_clubs()
-    return render_template("index.html", clubs=clubs)
+    query = request.args.get("search", "")
+    clubs = search_clubs(clubs, query)
+
+    return render_template("index.html", clubs=clubs, query=query)
 
 
 if __name__ == "__main__":

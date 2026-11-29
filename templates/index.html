@@ -3,10 +3,38 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>BoilerClubs</title>
 </head>
 <body>
     <h1>BoilerClubs</h1>
     <p>Discover Purdue campus clubs and organizations.</p>
+
+    <form method="GET" action="/">
+        <input type="text" name="search"
+               placeholder="Search clubs..."
+               value="{{ query }}">
+        <button type="submit">Search</button>
+        <a href="/">Clear</a>
+    </form>
+
+    <h2>Available Clubs ({{ clubs|length }})</h2>
+
+    {% for club in clubs %}
+        <div>
+            <h3>{{ club.name }}</h3>
+            <p><strong>Category:</strong> {{ club.category }}</p>
+            <p>{{ club.description }}</p>
+            <p><strong>Meetings:</strong> {{ club.meeting_time }}</p>
+            <p><strong>Events:</strong> {{ club.events }}</p>
+            <a href="{{ club.website }}" target="_blank"
+               rel="noopener noreferrer">
+                Visit Club Website
+            </a>
+        </div>
+        <hr>
+    {% else %}
+        <p>No matching clubs found.</p>
+    {% endfor %}
 </body>
 </html>
