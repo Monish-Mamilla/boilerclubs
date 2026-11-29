@@ -83,3 +83,16 @@ main {
 .site-footer p {
     margin: 0;
 }
+.favorite-btn.saved {
+    background-color: var(--purdue-gold);
+    border-color: var(--purdue-gold);
+    color: black;
+}
+
+.favorite-btn.saved:hover {
+    background-color: #b8a078;
+}
+
+.club-item[hidden] {
+    display: none !important;
+}
