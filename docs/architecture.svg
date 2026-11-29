@@ -1,0 +1,63 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="460" viewBox="0 0 800 460">
+
+    <defs>
+        <marker id="arrow" markerWidth="10" markerHeight="10"
+                refX="9" refY="3" orient="auto">
+            <path d="M0,0 L0,6 L9,3 Z" fill="#555"/>
+        </marker>
+    </defs>
+
+    <rect width="800" height="460" fill="#f5f5f5"/>
+
+    <g font-family="Arial" text-anchor="middle">
+
+        <text x="400" y="35" font-size="24" font-weight="bold">
+            BoilerClubs System Architecture
+        </text>
+
+        <rect x="280" y="60" width="240" height="65" rx="8" fill="#000000"/>
+        <text x="400" y="87" fill="#cfb991" font-size="18" font-weight="bold">
+            Student / Browser
+        </text>
+        <text x="400" y="109" fill="white" font-size="13">
+            Search, filter and save clubs
+        </text>
+
+        <rect x="280" y="185" width="240" height="75" rx="8" fill="#cfb991"/>
+        <text x="400" y="210" font-size="18" font-weight="bold">
+            Flask Backend
+        </text>
+        <text x="400" y="231" font-size="14">app.py</text>
+        <text x="400" y="249" font-size="13">Search and category filtering</text>
+
+        <rect x="30" y="330" width="220" height="85" rx="8" fill="white" stroke="#555"/>
+        <text x="140" y="357" font-size="17" font-weight="bold">JSON Dataset</text>
+        <text x="140" y="380" font-size="14">data/clubs.json</text>
+        <text x="140" y="400" font-size="13">Club information</text>
+
+        <rect x="290" y="330" width="220" height="85" rx="8" fill="white" stroke="#555"/>
+        <text x="400" y="357" font-size="17" font-weight="bold">Jinja Templates</text>
+        <text x="400" y="380" font-size="14">templates/index.html</text>
+        <text x="400" y="400" font-size="13">HTML, CSS and Bootstrap</text>
+
+        <rect x="570" y="60" width="200" height="85" rx="8" fill="white" stroke="#555"/>
+        <text x="670" y="86" font-size="17" font-weight="bold">Browser Storage</text>
+        <text x="670" y="109" font-size="14">JavaScript localStorage</text>
+        <text x="670" y="129" font-size="13">Saved club IDs</text>
+
+        <g stroke="#555" stroke-width="2" fill="none" marker-end="url(#arrow)">
+            <path d="M380 125 V185"/>
+            <path d="M420 185 V125"/>
+            <path d="M520 95 H570"/>
+            <path d="M330 260 L140 330"/>
+            <path d="M400 260 V330"/>
+        </g>
+
+        <text x="320" y="158" font-size="12">GET request</text>
+        <text x="480" y="158" font-size="12">Response</text>
+        <text x="210" y="285" font-size="12">Load data</text>
+        <text x="450" y="300" font-size="12">Render</text>
+
+    </g>
+</svg>

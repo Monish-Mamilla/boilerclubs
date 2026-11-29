@@ -8,33 +8,30 @@ students who are unfamiliar with campus organizations. Students
 may have to visit multiple websites to find clubs that match
 their interests.
 
-BoilerClubs is a web application that simplifies club discovery
-by allowing students to search, filter, and save campus
-organizations in one place.
+BoilerClubs simplifies this process by allowing students to
+search, filter, and save campus organizations in one place.
 
 ## Features
 
-- Browse a directory of 10 Purdue clubs.
+- Browse 10 Purdue clubs.
 - Search for clubs by name.
 - Filter clubs by category.
-- Combine search and category filters.
 - View club descriptions, meeting information, and events.
 - Access club websites directly.
 - Save and remove favorite clubs.
 - Retain favorites after refreshing the browser.
-- Use a responsive interface with Purdue-inspired colors.
+- Responsive interface with Purdue-inspired colors.
 
 ## How It Works
 
 The Flask backend loads club information from a JSON file.
-When a user searches for a club or selects a category, Flask
-processes the request and filters the dataset.
+When a student searches for a club or selects a category,
+Flask filters the dataset and passes the results to a Jinja
+template.
 
-Jinja templates generate the HTML page using the filtered
-results. Bootstrap and custom CSS provide the layout and styling.
-
-JavaScript handles the favorites feature using localStorage,
-allowing users to save clubs without creating an account.
+Bootstrap and custom CSS provide the website layout and styling.
+JavaScript uses localStorage to save favorite clubs without
+requiring users to create an account.
 
 ## System Architecture
 
@@ -51,7 +48,7 @@ allowing users to save clubs without creating an account.
 | CSS | Custom styling |
 | Bootstrap | Responsive interface |
 | Jinja | Dynamic HTML templates |
-| JavaScript | Interactive favorites feature |
+| JavaScript | Favorites functionality |
 | localStorage | Persistent browser storage |
 | unittest | Automated testing |
 | Git and GitHub | Version control |
@@ -98,13 +95,11 @@ pip install -r requirements.txt
 python app.py
 ```
 
-Open the following address in a web browser:
+Open the following address in your browser:
 
-```text
 http://127.0.0.1:5000
-```
 
-An internet connection is required to load Bootstrap from its CDN.
+An internet connection is required to load Bootstrap.
 
 ## Example Input and Output
 
@@ -140,7 +135,7 @@ Output:
 Click Save Club on Purdue Hackers.
 
 The button changes to Saved, and the club remains saved
-after refreshing the page.
+after refreshing the browser.
 
 ## Testing
 
@@ -150,40 +145,12 @@ Run the automated tests using:
 python -m unittest test_app -v
 ```
 
-The test suite covers:
-
-- JSON data loading
-- Homepage availability
-- Club name searching
-- Case-insensitive searching
-- Empty search inputs
-- Searches with no matching results
-- Category filtering
-- Combined search and filtering
-- Flask route responses
+The automated tests cover data loading, homepage availability,
+search functionality, category filtering, combined filtering,
+and searches with no matching results.
 
 The favorites feature can be tested manually by saving a club,
-refreshing the page, and verifying that the club remains saved.
-
-## Project Structure
-
-```text
-boilerclubs/
-├── data/
-│   └── clubs.json
-├── docs/
-│   └── architecture.svg
-├── static/
-│   ├── style.css
-│   └── script.js
-├── templates/
-│   └── index.html
-├── .gitignore
-├── app.py
-├── requirements.txt
-├── test_app.py
-└── README.md
-```
+refreshing the page, and checking whether it remains saved.
 
 ## Development Roadmap
 
@@ -196,12 +163,12 @@ boilerclubs/
 - [x] Display club information
 - [x] Implement club name search
 - [x] Add category filtering
-- [x] Style the interface with Bootstrap
+- [x] Style website with Bootstrap
 - [x] Create automated tests
 
 ### Additional Features
 
-- [x] Save favorite clubs
+- [x] Save and remove favorite clubs
 - [x] Persist favorites using localStorage
 - [x] Develop favorites on a separate Git branch
 - [x] Merge favorites feature into main
@@ -217,18 +184,16 @@ boilerclubs/
 
 ## Limitations
 
-The application currently uses a small, static JSON dataset.
+The application uses a small, static JSON dataset.
 Meeting times and events are not automatically updated.
 Students should confirm current information on club websites.
 
-Favorites are stored in the user's browser and are not
-synchronized across devices.
+Favorites are stored locally in the browser and are not
+synchronized across devices. The favorites view operates
+within the current search and category results.
 
 ## Video Demonstration
 
-Video link will be added after recording the project demonstration.
+Video link coming soon.
 
-## Disclaimer
 
-BoilerClubs is an independent student project and is not an
-official Purdue University application.
