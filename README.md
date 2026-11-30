@@ -194,6 +194,6 @@ within the current search and category results.
 
 ## Video Demonstration
 
-Video link coming soon.
+[BoilerClubs Project Demonstration](https://drive.google.com/file/d/18JuP3nBI7w10F8YpEHKNDA8soocPEAe2/view?usp=sharing)
 
 
